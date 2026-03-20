@@ -1,0 +1,96 @@
+
+body {
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+.glass-wrapper {
+    padding: 20px;
+}
+
+
+.custom-card {
+    background: rgba(255, 255, 255, 0.02); 
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 40px 30px;
+    width: 350px;
+    transition: all 0.4s ease-in-out;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+
+.custom-card:hover {
+    border-color: rgba(0, 150, 255, 0.5);
+    
+    box-shadow: 0 0 25px rgba(0, 150, 255, 0.3), 
+                inset 0 0 10px rgba(0, 150, 255, 0.1);
+    transform: translateY(-5px);
+}
+
+
+.title-label {
+    color: #555; 
+    font-size: 0.65rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+h4 {
+    letter-spacing: 2px;
+    font-size: 0.8rem !important;
+}
+
+
+.neon-hr {
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    margin: 5px 0 15px 0;
+    opacity: 1;
+}
+
+
+.form-control, .form-select {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: #fff !important;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+}
+
+
+.form-select {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23ffffff'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+
+.form-control:focus, .form-select:focus {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    border-color: #0096ff !important;
+    box-shadow: 0 0 8px rgba(0, 150, 255, 0.4);
+    outline: none;
+}
+
+
+#inputOctal {
+    font-size: 1.2rem;
+    font-weight: bold;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+
+option {
+    background-color: #111;
+    color: #fff;
+}
